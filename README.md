@@ -159,3 +159,11 @@ Danh sách nằm ở [`dsh-plugins.json`](dsh-plugins.json) — mỗi dòng `"<p
 Sau khi sửa, máy khác thấy thay đổi ở lần Discover kế tiếp (hoặc bấm refresh). Nếu vừa sửa tay mà không muốn chờ cron: `gh workflow run "Refresh plugin index"`.
 
 > Index là nội dung bên thứ ba: DSH kiểm format nhưng không kiểm title/icon/source. Chỉ add source bạn tin, và xem source trong hộp thoại xác nhận trước khi Install.
+
+## 9. Luật agent dùng chung — `~/.dsh/AGENTS.md`
+
+[`dsh/AGENTS.md`](dsh/AGENTS.md) là bản sao file user-global `~/.dsh/AGENTS.md` trên máy nguồn. Đây là file DSH nạp vào **mọi session**, trước cả `AGENTS.md` của từng workspace.
+
+Nội dung: mục **Critical Rules** (nạp skill TRƯỚC mọi hành động; cấm tự miễn trừ; announce "Using [skill] to [purpose]"; skill quy trình đi trước skill kỹ thuật; thứ tự ưu tiên user > AGENTS.md > skill) và bảng **red-flag** chặn các lý do lỏng ("câu này đơn giản", "cần ngữ cảnh trước", "skill này thừa"…).
+
+Máy mới: chép nguyên file vào `%USERPROFILE%\.dsh\AGENTS.md`. Workspace vẫn có thể có `AGENTS.md` riêng chồng lên (repo TOTK Guide là một ví dụ).
