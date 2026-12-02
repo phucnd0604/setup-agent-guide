@@ -49,4 +49,4 @@ If you think there is even a 1% chance a skill might apply to what you are doing
 | "I know what that means" | Knowing the concept ≠ using the skill. Invoke it. |
 | "I'll announce it at the end" | Announce is the first visible text, before any tool call. |
 | "No checklist, so no todo" | Every 2+ step task gets a todo list first. |
-| "Gather evidence silently first" | One visible line opens and closes every 3+ tool burst. |
+| "Gather evidence silently first" | One visible line opens and closes every 1~3 thinking turn. |
